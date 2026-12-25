@@ -2,7 +2,7 @@
 
 Dogmilk LICENSE 是一款宽松型开源许可证，允许任何人自由使用、修改、商业化及再分发软件，包括以闭源形式分发。
 
-[许可证原文](./Dogmilk-LICENSE-1.0.md)
+[许可证原文](./Dogmilk-LICENSE-1.1.md)
 
 **主要规则：**
 

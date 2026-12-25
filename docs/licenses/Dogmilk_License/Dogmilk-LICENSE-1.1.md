@@ -1,5 +1,5 @@
 Dogmilk LICENSE
-Version 1.0   by GuoqiFish(XINGJI Interactive Software) 2026
+Version 1.1   by GuoqiFish(XINGJI Interactive Software) 2026
 
 \<Project Name>
 Copyright(C) \<Year> \<Copyright Holder>
@@ -8,7 +8,7 @@ ENGLISH — AUTHORITATIVE TEXT
 
 1. Definitions
 
-"License" means the terms in Sections 1 through 11 of this document.
+"License" means the terms in Sections 1 through 12 of the authoritative English text in this document. The Chinese text is a reference translation, and the Appendix is informational, as provided in Section 11.
 
 "Work" means the software project and accompanying material that a copyright holder, or someone authorized by that holder (the "Licensor"), makes available under this License. Separately licensed third-party material retains its own license.
 
@@ -20,7 +20,7 @@ ENGLISH — AUTHORITATIVE TEXT
 
 "Derivative Work" means a work incorporating a copyright-protected adaptation of the Work or a portion of it. An independent work does not become a Derivative Work solely because it communicates through an interface, links to a separable component, or is distributed alongside the Work.
 
-"Original Project" means the upstream project constituting the Work. Its "Project Name" and "Project URL" are those identified by the Licensor in the accompanying NOTICE file or other project documentation. If no special designation is given, use the upstream project name and official homepage or source repository URL stated in that documentation. Renaming a downstream project does not change the identity of the Original Project.
+"Original Project" means the upstream project constituting the Work. The Licensor shall identify its "Project Name" and "Project URL" in the NOTICE file or other project documentation supplied with the Work. An expressly labeled "Project Name" and "Project URL" pair takes priority over other names or links in the same distribution. The Project URL must identify the Original Project itself and must not be replaced by a downstream project URL. If no specific URL is designated, use, in order of preference, the Original Project's official homepage, official source repository, or—if neither is available—a publicly accessible and verifiable archive of the Original Project's source distribution or release snapshot that reasonably identifies the project and the relevant source version. A canonical or immutable source archive may be used for this purpose. If none of these is available, the Licensor must designate a stable, publicly accessible URL identifying the Original Project before distributing the Work under this License. Renaming a downstream project does not change the identity of the Original Project.
 
 "Covered Adaptation" means a software project or version meeting the attribution threshold in Section 5. This term is used only for the additional obligations in Section 6.
 
@@ -44,7 +44,7 @@ A patent dispute unrelated to the Work or its incorporated Contributions does no
 
 When You distribute the Work, a Derivative Work, or a portion of either, with or without changes and in any form, You must meet the following conditions. These conditions apply regardless of the percentage of code reused.
 
-(a) License copy. Supply recipients with a complete copy of this License. A link by itself does not replace that copy.
+(a) License copy. Supply recipients with a complete copy of this License. For this purpose, a complete copy means the full Dogmilk LICENSE Version 1.1 Draft document as supplied with the Work, including the authoritative English terms in Sections 1 through 12, the Chinese reference translation, and the informational Appendix. The translation and Appendix do not create independent license conditions or override the authoritative English terms. A link by itself does not replace that copy.
 
 (b) Modification notices. Each source-code file that You have changed must contain a reasonably noticeable statement that it was modified and a brief, meaningful description of the changes. A complete change history or line-by-line diff is not required. For Object-only distribution, these notices must appear in the corresponding modified source-code files; this requirement does not require disclosure of those files.
 
@@ -70,7 +70,7 @@ Merely mirroring, repackaging, distributing, or operating an unchanged copy of t
 
 A "Reference Version" is a complete upstream release or source snapshot actually used as source input by You, or by an earlier downstream developer or distributor in the provenance of your retained code. An older upstream version is not a Reference Version merely because the retained code has ancestors in it. Use the Original Project identified in Section 1, rather than an arbitrarily selected directory, an unrelated larger repository, or a version not actually used as such an input. Only Reference Versions containing at least one eligible original source line can be used for the percentage test.
 
-"Eligible original source lines" are nonblank physical lines containing implementation or build code maintained as the Original Project's preferred editable Source and covered by this License. Count them in the Reference Version's original layout. Exclude comment-only lines, generated output that is not the preferred editable Source, separately maintained third-party dependencies, prose documentation, non-code assets, and ancillary tests, examples, and benchmarks.
+"Eligible original source lines" are nonblank physical lines containing implementation or build code maintained as the Original Project's preferred editable Source and covered by this License. Count them in the Reference Version's original layout. A physical line containing both eligible source code and an inline comment counts as one eligible line; a comment-only line does not count. Exclude generated output that is not the preferred editable Source, separately maintained third-party dependencies, prose documentation, non-code assets, and ancillary tests, examples, and benchmarks.
 
 5.3 Retained code
 
@@ -78,7 +78,7 @@ A "Reference Version" is a complete upstream release or source snapshot actually
 
 Renaming identifiers, moving code, changing formatting, compressing code, splitting or combining files, and adapting or translating retained code do not erase its origin. Do not count independently written additions, code that has actually been removed or independently replaced, or similarities consisting only of ideas, functionality, interfaces, or other unprotected elements.
 
-Assess compiled or generated forms by the Source from which they were produced. If several upstream versions are used, test each actual Reference Version against all retained code corresponding to that version; exceeding the threshold for any one version is sufficient. Adding unrelated downstream code does not change the ratio.
+Assess compiled or generated forms by the Source from which they were produced. If several upstream versions are used, calculate the ratio independently for each actual Reference Version, comparing that version with all retained code corresponding to it. Do not pool or aggregate line counts or percentages across different Reference Versions. Count each original source location no more than once within its Reference Version. Exceeding the threshold for any one Reference Version is sufficient. Adding unrelated downstream code does not change any ratio.
 
 5.4 Independent components and limits
 
@@ -92,7 +92,7 @@ Assess the version being distributed, offered as a service, or promoted. Crossin
 
 6.1 Standing attribution for distribution and services
 
-If You distribute a Covered Adaptation outside your organization, or provide its functionality to external users over a network, You must provide an attribution in at least one reasonably accessible standing location associated with that software or service. Suitable locations include its description, documentation, About page, copyright or legal-information page, or official website.
+For purposes of this Section, an "external recipient or user" means any person or entity other than You or a person acting solely on Your behalf in Your private or internal operations. If You distribute a Covered Adaptation to any external recipient, whether publicly or privately, or provide its functionality to external users over a network, You must provide an attribution in at least one reasonably accessible standing location associated with that software or service. Suitable locations include its description, documentation, About page, copyright or legal-information page, or official website.
 
 The attribution must contain the following English wording, replacing the placeholder with the actual Project Name:
 
@@ -106,9 +106,9 @@ This condition applies whether the service is paid or free and whether access re
 
 Every advertising or promotional item that You publish, commission, authorize, or control and that specifically promotes a Covered Adaptation or a service providing it must also contain the attribution and Project URL required by Section 6.1. This applies even before the software is distributed or the service becomes available.
 
-Such items include advertising placements, promotional web pages, product listings, promotional videos, promotional articles, brochures, and promotional social-media posts. The attribution may appear anywhere in the item or in a clearly accompanying caption or description presented with that item. For a video, it may appear in the video or its accompanying published description. Whenever an item is presented separately without that caption or description, that separate presentation must itself include the attribution.
+Such items include advertising placements, promotional web pages, product listings, promotional videos, promotional articles, brochures, and promotional social-media posts. An item and its caption or description count as one published item only when they are presented together to the audience in the ordinary manner in which that item is accessed. The attribution may appear anywhere in the item or in such a clearly accompanying caption or description. For a video, it may appear in the video or its accompanying published description. Whenever an item is republished, reposted, or presented separately without that caption or description, that separate presentation must itself include the attribution.
 
-A readable URL is sufficient where hyperlinks are unavailable. A link only to your own About page or general website does not replace the required attribution and Project URL. Keeping a standing attribution under Section 6.1 does not excuse attribution on individual promotional items. No particular logo, screen position, typeface, or display duration is required, but the attribution must be reasonably readable and must not be concealed.
+A readable URL is sufficient where hyperlinks are unavailable. A link only to your own About page or general website does not replace the required attribution and Project URL. Keeping a standing attribution under Section 6.1 does not excuse attribution on individual promotional items. No particular logo, screen position, typeface, or display duration is required, but the attribution must be reasonably readable and must not be concealed. If a publication or advertising format cannot present both the required attribution and Project URL in the item or in a clearly accompanying caption or description, that format does not excuse compliance; You must use a format that can display both.
 
 You are not responsible under this clause for independent third-party reporting, reviews, or posts that You did not commission, authorize, or control. A purely factual, nonpromotional mention, or an advertisement unrelated to the Covered Adaptation, does not trigger this clause.
 
@@ -146,6 +146,24 @@ The English text is the authoritative statement of this License. The Chinese tex
 
 Nothing in this License limits rights or exceptions that applicable law grants independently of this License. The explanatory appendix is not an additional license condition.
 
+12. Severability and Apache 2.0 Interpretive Reference
+
+12.1 Severability
+
+If any provision of this License is held to be invalid, illegal, or unenforceable under applicable law, that provision shall, to the maximum extent permitted by applicable law, be interpreted or reformed only to the minimum extent necessary to make it valid and enforceable while preserving its original intent. If it cannot be made valid or enforceable, it shall be severed from this License. The invalidity or unenforceability of that provision shall not affect the validity or enforceability of the remaining provisions. Unless applicable law requires otherwise, the determination shall apply only within the relevant jurisdiction and circumstances.
+
+Where applicable law permits a provision to be narrowed or reformed, the intended result is to preserve the provision's original purpose without materially expanding the obligations or restrictions imposed on You. This Section does not authorize the automatic replacement of an invalid provision with an unrelated or more restrictive term.
+
+12.2 Apache License 2.0 as a Supplementary Interpretive Reference
+
+This License shall first be interpreted according to its own wording, context, structure, purposes, and expressly stated allocation of rights and obligations. If a provision is genuinely ambiguous, incomplete, or appears to contain an unintended drafting gap or loophole, the corresponding provisions and interpretive principles of the Apache License, Version 2.0 (January 2004), published at https://www.apache.org/licenses/LICENSE-2.0, may be consulted as a supplementary and persuasive interpretive reference, but only to the extent they are relevant and consistent with this License.
+
+This reference is interpretive only. The Apache License, Version 2.0, is not incorporated into this License, in whole or in part, and does not automatically supply independent terms, conditions, permissions, obligations, remedies, or restrictions. A matter not expressly addressed by this License shall not, solely by reason of this paragraph, become subject to an independent Apache 2.0 requirement.
+
+Where this License expressly provides a rule, that rule shall prevail over any different or inconsistent provision or principle in Apache 2.0. In particular, this Section shall not override, reduce, or otherwise alter the requirements of this License concerning redistribution, preservation of notices, the strictly greater-than-80% attribution threshold, public attribution, or attribution on each advertising or promotional item.
+
+If a provision is invalid or unenforceable, Section 12.1 governs its interpretation, reformation, or severance. Apache 2.0 may be considered only as a relevant interpretive reference where legally appropriate; it does not, by itself, cure, replace, or reinstate an invalid provision. Later versions or modifications of Apache 2.0 do not automatically apply.
+
 END OF TERMS
 
 Appendix — Applying this License (informational)
@@ -155,16 +173,18 @@ Place the complete license in the distribution, commonly as LICENSE. Identify th
     Project Name: <Original Project Name>
     Project URL: <Official project or repository URL>
     Copyright <Year> <Copyright Holder>
-    License: Dogmilk LICENSE, Version 1.0
+    License: Dogmilk LICENSE, Version 1.1 Draft
 
-Replace the placeholders with actual information. Keep existing notices when adopting the license for material whose rights You are authorized to license. A source-file header may identify the copyright holder and refer to Dogmilk LICENSE, Version 1.0, in the accompanying LICENSE file. Modified source files also need the description required by Section 4(b).
+Replace the placeholders with actual information. Keep existing notices when adopting the license for material whose rights You are authorized to license. A source-file header may identify the copyright holder and refer to Dogmilk LICENSE, Version 1.1 Draft, in the accompanying LICENSE file. Modified source files also need the description required by Section 4(b).
 
 
 中文 — 参考译文
 
+草案状态说明（非许可条款）：本文件是供审阅的拟议修订稿，尚未获准正式发布。除非且直到相关权利人明确采用 Version 1.1，否则本草案不修改或替代任何现有 Version 1.0 发行或授权。
+
 1. 定义
 
-“本许可证”指本文第 1 条至第 11 条规定的条款。
+“本许可证”指本文英文权威文本第 1 条至第 12 条规定的条款。中文文本为参考译文，附录为说明性内容，具体见第 11 条。
 
 “作品”指由著作权人或其授权的人（“许可方”）依据本许可证提供的软件项目及其随附材料。单独采用其他许可证的第三方材料继续适用其自身的许可证。
 
@@ -176,7 +196,7 @@ Replace the placeholders with actual information. Keep existing notices when ado
 
 “衍生作品”指包含对作品或其部分内容进行受著作权保护的改编而形成的作品。独立作品不会仅因通过接口通信、链接可分离的组件，或与作品一同分发而成为衍生作品。
 
-“原项目”指构成作品的上游项目。其“项目名称”和“项目网址”以许可方在随附 NOTICE 文件或其他项目文档中指定的信息为准。未作专门指定时，使用该文档所载的上游项目名称，以及官方网站或源代码仓库网址。下游项目改名不改变原项目的身份。
+“原项目”指构成作品的上游项目。许可方应在随作品提供的 NOTICE 文件或其他项目文档中明确指定其“项目名称”和“项目网址”。在同一分发物中，明确标注为“Project Name”和“Project URL”的对应信息优先于其他名称或链接。项目网址必须指向原项目本身，不得以下游项目网址替代。未指定具体网址时，应依次使用原项目的官方网站、官方源代码仓库；如果两者均不可用，则可使用能够公开访问且可核实来源的原项目源码分发包或发行版本快照归档网址，但该网址应足以识别原项目及相关源码版本。为此可以使用规范的或不可变的源码归档。如果上述网址均不存在，许可方必须在依据本许可证分发作品前，指定一个稳定且可公开访问、能够识别原项目的网址。下游项目改名不改变原项目的身份。
 
 “须署名改造作品”指达到第 5 条署名门槛的软件项目或版本。该术语仅用于第 6 条规定的额外义务。
 
@@ -200,7 +220,7 @@ Replace the placeholders with actual information. Keep existing notices when ado
 
 当您以任何形式分发作品、衍生作品或其中的部分内容时，无论是否作出修改，均须遵守以下条件。这些条件不受代码复用比例的影响。
 
-（a）许可证副本。向接收者提供本许可证的完整副本。仅提供链接不能代替该副本。
+（a）许可证副本。向接收者提供本许可证的完整副本。就本款而言，完整副本是指随作品提供的 Dogmilk LICENSE Version 1.1 Draft 文件全文，包括第 1 条至第 12 条英文权威条款、中文参考译文及说明性附录。中文译文和附录不产生独立的许可条件，也不优先于英文权威条款。仅提供链接不能代替该副本。
 
 （b）修改说明。您修改过的每个源代码文件，均须在文件中以合理醒目的方式说明其已被修改，并简要、实质性地描述修改内容。不要求提供完整修改历史或逐行差异。如果仅分发目标形式，这些说明仍须存在于相应的已修改源代码文件中；本要求不强制公开这些文件。
 
@@ -226,7 +246,7 @@ Replace the placeholders with actual information. Keep existing notices when ado
 
 “参考版本”指您实际作为源码输入使用的完整上游发行版本或源码快照，或留存代码来源链上的较早下游开发者或分发者实际作为源码输入使用的此类版本。不能仅因留存代码的历史祖先存在于某个更早上游版本中，就将该版本视为参考版本。应以第 1 条确定的原项目为范围，不得任意选取某个目录、无关的更大仓库，或未实际作为此类输入使用的版本。仅包含至少一行原始有效源码的参考版本，才能用于百分比判断。
 
-“原始有效源码行数”指原项目中受本许可证涵盖，且作为优先用于修改的可编辑源码进行维护的实现代码或构建代码所占用的非空物理行数。按参考版本的原始排版计数。排除纯注释行、不作为优先可编辑源码维护的生成输出、独立维护的第三方依赖、纯文字文档、非代码资源，以及辅助性的测试、示例和基准测试代码。
+“原始有效源码行数”指原项目中受本许可证涵盖，且作为优先用于修改的可编辑源码进行维护的实现代码或构建代码所占用的非空物理行数。按参考版本的原始排版计数。同时包含符合条件的源代码和行内注释的物理行，计为一行有效源码；纯注释行不计入。排除不作为优先可编辑源码维护的生成输出、独立维护的第三方依赖、纯文字文档、非代码资源，以及辅助性的测试、示例和基准测试代码。
 
 5.3 留存代码
 
@@ -234,7 +254,7 @@ Replace the placeholders with actual information. Keep existing notices when ado
 
 标识符改名、代码搬移、重新排版、代码压缩、文件拆分或合并，以及对留存代码进行改编或翻译，均不消除其来源。独立编写的新增内容、确已删除或由独立编写内容替换的代码，以及仅涉及思想、功能、接口或其他不受保护要素的相似性，不计入分子。
 
-对于编译或生成的形式，按照其对应源码进行判断。如果使用了多个上游版本，应将每个实际参考版本与所有对应于该版本的留存代码进行比较；任一版本超过门槛即足以触发。向下游项目增加无关代码，不改变该比例。
+对于编译或生成的形式，按照其对应源码进行判断。如果使用了多个上游版本，应对每个实际参考版本分别计算比例，将该版本与所有对应于该版本的留存代码进行比较。不同参考版本的行数或比例不得合并或累计；在同一参考版本内，每个原始源码位置最多计数一次。任一参考版本超过门槛即足以触发。向下游项目增加无关代码，不改变任何一个比例。
 
 5.4 独立组件及适用限度
 
@@ -248,7 +268,7 @@ Replace the placeholders with actual information. Keep existing notices when ado
 
 6.1 分发及服务中的常设署名
 
-如果您向组织外部分发须署名改造作品，或者通过网络向外部用户提供其功能，您须在与该软件或服务相关的至少一个合理可访问的常设位置提供署名。适当位置包括软件介绍、文档、关于页面、版权或法律信息页面，以及官方网站。
+就本条而言，“外部接收者或用户”是指您本人以及仅代表您进行私人或内部活动的人员以外的任何个人或实体。如果您向任何外部接收者分发须署名改造作品，无论公开还是私下分发，或者通过网络向外部用户提供其功能，您均须在与该软件或服务相关的至少一个合理可访问的常设位置提供署名。适当位置包括软件介绍、文档、关于页面、版权或法律信息页面，以及官方网站。
 
 署名必须包含以下英文文字，并将占位符替换为实际项目名称：
 
@@ -260,11 +280,11 @@ Replace the placeholders with actual information. Keep existing notices when ado
 
 6.2 每份广告及推广材料
 
-凡由您发布、委托、授权或控制，且专门宣传须署名改造作品或提供该作品的服务的广告或推广材料，均须包含第 6.1 条所要求的署名及项目网址。即使尚未分发软件或开放服务，本要求也适用。
+凡由您发布、委托、授权或控制，且专门宣传须署名改造作品或提供该作品的服务的广告或推广材料，均须包含第 6.1 条所要求的署名及项目网址。即使尚未分发软件或开放服务，本要求也适用。对于发布前宣传，应以宣传发布时实际被推广的实现版本或候选发行版本的源码适用第 5 条门槛；如果当时尚不存在任何实现，不能仅凭计划中的项目名称认定其已构成须署名改造作品。此后如实际实现达到门槛，仍在展示或再次发布的相关推广材料必须在继续展示或再次发布前补充署名。
 
-这些材料包括广告投放、推广网页、产品上架介绍、推广视频、推广文章、宣传册及推广性质的社交媒体帖子。署名可以位于材料内任意位置，或与该材料一同明确展示的说明文字中。对于视频，署名可以位于视频画面或随视频发布的说明中。如果某份材料脱离该说明文字单独展示，则该次独立展示必须自行包含署名。
+这些材料包括广告投放、推广网页、产品上架介绍、推广视频、推广文章、宣传册及推广性质的社交媒体帖子。只有当材料与其说明文字在受众正常访问该材料时一并展示，才视为同一份发布材料。署名可以位于材料内任意位置，或与该材料一同明确展示的说明文字中。对于视频，署名可以位于视频画面或随视频发布的说明中。如果材料被重新发布、转发，或脱离该说明文字单独展示，则该次独立展示必须自行包含署名。
 
-无法使用超链接时，可以展示可读的网址。仅提供您自己的关于页面或一般网站链接，不能代替规定的署名及原项目网址。依据第 6.1 条保留常设署名，不免除每份推广材料的署名要求。不要求特定标志、画面位置、字体或展示时长，但署名必须合理可读，不得隐藏。
+无法使用超链接时，可以展示可读的网址。仅提供您自己的关于页面或一般网站链接，不能代替规定的署名及原项目网址。依据第 6.1 条保留常设署名，不免除每份推广材料的署名要求。不要求特定标志、画面位置、字体或展示时长，但署名必须合理可读，不得隐藏。如果某种发布或广告格式无法在该份材料或其明确随附的说明文字中同时展示规定的署名和项目网址，该格式不构成免于履行本条义务的理由；您必须改用能够同时展示两项信息的格式。
 
 对于并非由您委托、授权或控制的独立第三方报道、评论或帖子，您不承担本款义务。纯事实性且不具有推广性质的提及，以及与须署名改造作品无关的广告，不触发本款。
 
@@ -302,15 +322,41 @@ Replace the placeholders with actual information. Keep existing notices when ado
 
 本许可证不限制适用法律独立于本许可证授予的权利或例外。说明性附录不构成额外的许可条件。
 
+12. 条款可分割性及 Apache 2.0 解释参考
+
+12.1 条款可分割性
+
+如果本许可证的任何条款根据适用法律被认定为无效、违法或不可执行，则应在适用法律允许的最大范围内，仅对该条款作出为使其有效且可执行所必需的最小限度解释或调整，并尽可能保留其原始意图。如果无法使该条款有效或可执行，则应将该条款从本许可证中分割。该条款的无效或不可执行，不影响其他条款的有效性及可执行性。除非适用法律另有强制要求，该认定仅适用于相关司法管辖区及具体情形。
+
+在适用法律允许对条款作限缩解释或调整的情况下，应尽可能保留该条款的原始目的，且不得实质性扩大对您的义务或限制。本条不授权将无效条款自动替换为无关或限制性更强的条款。
+
+12.2 Apache License 2.0 作为补充解释参考
+
+应首先根据本许可证自身的文字、上下文、结构、目的以及明确规定的权利义务分配解释本许可证。如果某项规定确实存在歧义、不完整，或看起来存在非预期的起草遗漏或漏洞，可以将 Apache Software Foundation 发布的 Apache License, Version 2.0（2004 年 1 月版，https://www.apache.org/licenses/LICENSE-2.0）中的对应条款及解释原则作为补充且具有说服力的解释参考，但仅限于其具有相关性且与本许可证一致的范围。
+
+该引用仅具有解释参考作用。Apache License, Version 2.0 不会全部或部分并入本许可证，也不会自动提供独立的条款、条件、许可、义务、救济或限制。不得仅因本款存在，就将本许可证未明确规定的事项自动认定为适用 Apache 2.0 的独立要求。
+
+如果本许可证已对某事项作出明确规定，则以本许可证的规定为准，优先于 Apache 2.0 中任何不同或不一致的规定或原则。特别是，本条不得推翻、削弱或以其他方式改变本许可证关于再分发、原有通知保留、严格大于 80% 的署名门槛、公开署名，以及每份广告或推广材料署名的要求。
+
+如果某项规定无效或不可执行，应由第 12.1 条处理其解释、调整或分割。仅在法律上适当的情况下，Apache 2.0 才可作为相关解释参考；其本身不能修复、替代或恢复任何无效条款。Apache 2.0 的后续版本或修改版本不自动适用。
+
 条款结束
 
 附录 — 如何采用本许可证（说明性内容）
 
-在分发物中附上完整许可证，通常命名为 LICENSE。请在 NOTICE 或随附文档中注明项目名称及稳定的公开网址，例如：
+在分发物中附上完整许可证，通常命名为 LICENSE。请在 NOTICE 或随附文档中注明项目名称及稳定的公开网址。应优先使用官方网站或官方源代码仓库；两者均不可用时，可使用能够核实来源的公开源码归档网址。例如：
 
     Project Name: <原项目名称>
     Project URL: <官方项目或仓库网址>
     Copyright <年份> <著作权人>
-    License: Dogmilk LICENSE, Version 1.0
+    License: Dogmilk LICENSE, Version 1.1 Draft
 
-请将占位符替换为真实信息。为您有权许可的材料采用本许可证时，保留已有通知。源文件头可以注明著作权人，并引用随附 LICENSE 文件中的 Dogmilk LICENSE, Version 1.0。修改过的源文件还须包含第 4 条（b）项要求的修改说明。
+请将占位符替换为真实信息。为您有权许可的材料采用本许可证时，保留已有通知。源文件头可以注明著作权人，并引用随附 LICENSE 文件中的 Dogmilk LICENSE, Version 1.1 Draft。修改过的源文件还须包含第 4 条（b）项要求的修改说明。
+
+署名比例示例（仅供说明，不构成额外许可条件）：
+
+- 原项目某一参考版本有 1,000 行有效源码，留存 800 行：比例为 80%，不达到门槛。
+- 同一参考版本留存 801 行：比例为 80.1%，超过门槛。
+- 如果两个实际参考版本分别为 1,000 行中留存 600 行，以及 1,000 行中留存 400 行，应分别计算为 60% 和 40%；不得将两者合并或累计。由于任一版本均未超过 80%，不触发第 6 条的额外署名门槛。
+- 同时包含符合条件的源代码和行内注释的物理行计为一行；纯注释行不计入。
+- 原项目官方网站和官方仓库均不可用时，可使用能核实来源并识别原项目及相关版本的公开源码归档网址。不得使用下游项目网址代替原项目网址。
